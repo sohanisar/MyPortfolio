@@ -1,0 +1,68 @@
+.navbar-links{
+    background-color:rgb(216, 169, 169);
+    font-size: 20px;
+    padding: 15px;
+    display: flex;
+    /* flex is for sequence; */
+    box-shadow: #333;
+    justify-content: space-between;
+    /* justify content to add space between links */
+    align-items: center;
+    color: brown;
+}
+.navbar-links:hover{
+    color: green;
+}
+.p{
+    font-size: 35px;
+}
+.heading{
+    font-size: 30px;
+    color: rgb(32, 32, 156);
+}
+.footer{
+    /* background-color: #db9898; */
+    text-align: center;
+    align-items: center;
+    padding: 15px;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.table{
+    justify-content: center;
+    border-width: 20px;
+    border-radius: 20px;
+    border-color: #333;
+    font-family: 'Times New Roman', Times, serif;
+}
+.form{
+    width: 400px;
+    background-color: white;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 10px;
+    border: 2px solid rgb(59, 55, 55);
+    border-width: 20px;
+    border-radius: 20px;
+    box-shadow: #333;
+}
+.label{
+    font-weight: bold;
+    color: rgb(17, 15, 19);
+    font-size: 25px;
+}
+.input{
+    padding: 10px;
+    border: solid;
+}
+.role-text{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.hobbies li {
+    background-color: #bd5394;
+    padding: 10px;
+    font-size: 18px;
+    margin:2px;
+}
